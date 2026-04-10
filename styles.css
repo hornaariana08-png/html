@@ -1,0 +1,117 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* GENERAL */
+body {
+  font-family: 'Cinzel', serif;
+  color: white;
+}
+
+/* PANTALLA 1 */
+.center-screen {
+  background: black;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+.logo-big {
+  width: 200px;
+}
+
+/* PANTALLA 2 */
+.home {
+  background: black;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+.box {
+  text-align: center;
+}
+
+.btn {
+  display: inline-block;
+  margin: 20px 0;
+  padding: 15px;
+  background: linear-gradient(red, beige);
+  color: white;
+  text-decoration: none;
+}
+
+/* PANTALLA 3 */
+.select {
+  background: url("img/bg.jpg") center/cover no-repeat;
+  padding: 20px;
+  text-align: center;
+}
+
+.title {
+  margin-bottom: 20px;
+}
+
+/* FLEX */
+.arena {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.fighter {
+  width: 30%;
+}
+
+.fighter img {
+  width: 100%;
+}
+
+.center .logo {
+  width: 120px;
+}
+
+.name {
+  padding: 5px;
+}
+
+.red { background: red; }
+.blue { background: navy; }
+
+/* GRID */
+.grid {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 10px;
+  margin-top: 20px;
+}
+
+.grid img {
+  width: 100%;
+  border: 3px solid red;
+}
+
+/* FOOTER */
+.footer {
+  margin-top: 20px;
+}
+
+/* 📱 RESPONSIVE */
+@media (max-width: 768px) {
+
+  .arena {
+    flex-direction: column;
+  }
+
+  .fighter {
+    width: 70%;
+  }
+
+  .grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
